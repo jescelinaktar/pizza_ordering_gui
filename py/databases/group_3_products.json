@@ -1,0 +1,64 @@
+{
+    "pizzas": {
+        "Margherita": {
+            "name": "Margherita",
+            "sizes": {
+                "small": 10,
+                "medium": 12,
+                "large": 15
+            }
+        },
+        "Pepperoni": {
+            "name": "Pepperoni",
+            "sizes": {
+                "small": 12,
+                "medium": 14,
+                "large": 17
+            }
+        },
+        "Four seasons": {
+            "name": "Four seasons",
+            "sizes": {
+                "small": 11.5,
+                "medium": 13.5,
+                "large": 16.5
+            }
+        },
+        "Hawaiian": {
+            "name": "Hawaiian",
+            "sizes": {
+                "small": 10,
+                "medium": 12,
+                "large": 14
+            }
+        }
+    },
+    "toppings": {
+        "Rucola": {
+            "price": 1.5
+        },
+        "Mushrooms": {
+            "price": 2
+        },
+        "Garlic Dip": {
+            "price": 3
+        },
+        "Spicy Mayo Dip": {
+            "price": 3
+        }
+    },
+    "drinks": {
+        "Coke": {
+            "price": 3
+        },
+        "Sprite": {
+            "price": 3
+        },
+        "Fanta": {
+            "price": 3
+        },
+        "Water": {
+            "price": 2
+        }
+    }
+}
